@@ -1,0 +1,381 @@
+/* style.css - Elite Hall & Projector System Pro v13.0 */
+
+/* ===== ROOT VARIABLES ===== */
+.root {
+    /* Colors */
+    -primary-color: #0f172a;
+    -secondary-color: #1e293b;
+    -accent-color: #3b82f6;
+    -success-color: #10b981;
+    -warning-color: #f59e0b;
+    -danger-color: #ef4444;
+    -text-primary: #334155;
+    -text-secondary: #64748b;
+    -text-light: #94a3b8;
+    -bg-primary: #f8fafc;
+    -bg-secondary: #f1f5f9;
+    -bg-white: #ffffff;
+    -border-color: #e2e8f0;
+
+    /* Effects */
+    -shadow-light: dropshadow(three-pass-box, rgba(0,0,0,0.05), 10, 0, 0, 5);
+    -shadow-medium: dropshadow(three-pass-box, rgba(0,0,0,0.1), 20, 0, 0, 10);
+    -shadow-large: dropshadow(three-pass-box, rgba(0,0,0,0.1), 30, 0, 0, 15);
+
+    /* Fonts */
+    -font-family: 'Segoe UI', 'System', sans-serif;
+}
+
+/* ===== APPLICATION BACKGROUNDS ===== */
+.app-background {
+    -fx-background-color: -bg-primary;
+}
+
+.auth-background {
+    -fx-background-color: -bg-secondary;
+}
+
+/* ===== CARD STYLES ===== */
+.card {
+    -fx-background-color: -bg-white;
+    -fx-background-radius: 15;
+    -fx-effect: -shadow-light;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 15;
+}
+
+.card-large {
+    -fx-background-color: -bg-white;
+    -fx-background-radius: 24;
+    -fx-effect: -shadow-large;
+}
+
+.card-admin {
+    -fx-background-color: -secondary-color;
+    -fx-background-radius: 15;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    -fx-background-color: -primary-color;
+    -fx-padding: 20;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -text-light;
+    -fx-cursor: hand;
+    -fx-padding: 12;
+    -fx-alignment: center-left;
+    -fx-font-weight: normal;
+    -fx-max-width: infinity;
+}
+
+.nav-button:hover {
+    -fx-background-color: -secondary-color;
+    -fx-text-fill: white;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+    -fx-background-color: -primary-color;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 14;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-max-width: infinity;
+}
+
+.btn-secondary {
+    -fx-background-color: -accent-color;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.btn-success {
+    -fx-background-color: -success-color;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.btn-danger {
+    -fx-background-color: -danger-color;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.btn-warning {
+    -fx-background-color: -warning-color;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.btn-transparent {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.btn-sm {
+    -fx-font-size: 10;
+    -fx-padding: 6 10;
+}
+
+.btn-outline {
+    -fx-background-color: white;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-logout {
+    -fx-background-color: -danger-color;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-max-width: infinity;
+    -fx-padding: 10;
+}
+
+/* ===== TEXT STYLES ===== */
+.heading-1 {
+    -fx-font-family: -font-family;
+    -fx-font-weight: bold;
+    -fx-font-size: 32;
+}
+
+.heading-2 {
+    -fx-font-family: -font-family;
+    -fx-font-weight: bold;
+    -fx-font-size: 24;
+}
+
+.heading-3 {
+    -fx-font-family: -font-family;
+    -fx-font-weight: bold;
+    -fx-font-size: 20;
+}
+
+.heading-4 {
+    -fx-font-family: -font-family;
+    -fx-font-weight: bold;
+    -fx-font-size: 18;
+}
+
+.heading-5 {
+    -fx-font-family: -font-family;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+}
+
+.text-primary {
+    -fx-fill: -text-primary;
+}
+
+.text-secondary {
+    -fx-fill: -text-secondary;
+}
+
+.text-light {
+    -fx-fill: -text-light;
+}
+
+.text-success {
+    -fx-fill: -success-color;
+    -fx-font-weight: bold;
+}
+
+.text-brand {
+    -fx-fill: white;
+    -fx-font-family: -font-family;
+    -fx-font-weight: 900;
+    -fx-font-size: 24;
+}
+
+/* ===== FORM ELEMENTS ===== */
+.text-field {
+    -fx-background-radius: 8;
+    -fx-padding: 8 12;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 8;
+}
+
+.text-field:focus {
+    -fx-border-color: -accent-color;
+}
+
+.password-field {
+    -fx-background-radius: 8;
+    -fx-padding: 8 12;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 8;
+}
+
+.combo-box {
+    -fx-background-radius: 8;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 8;
+}
+
+.date-picker {
+    -fx-background-radius: 8;
+}
+
+.spinner {
+    -fx-background-radius: 8;
+}
+
+.search-field {
+    -fx-background-radius: 20;
+    -fx-padding: 8 15;
+}
+
+/* ===== TABLE VIEW ===== */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: -bg-secondary;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-padding: 10;
+}
+
+/* ===== CHART CONTAINERS ===== */
+.chart-container {
+    -fx-background-color: -bg-white;
+    -fx-padding: 20;
+    -fx-background-radius: 15;
+}
+
+/* ===== ALERTS & NOTIFICATIONS ===== */
+.alert-box {
+    -fx-background-color: -bg-white;
+    -fx-padding: 20;
+    -fx-background-radius: 15;
+}
+
+.alert-dot-warning {
+    -fx-fill: -danger-color;
+}
+
+.alert-dot-success {
+    -fx-fill: -success-color;
+}
+
+.alert-dot-info {
+    -fx-fill: -accent-color;
+}
+
+/* ===== USER PROFILE ===== */
+.user-profile {
+    -fx-background-color: -secondary-color;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-padding: 12 10;
+}
+
+.avatar-circle {
+    -fx-fill: -accent-color;
+}
+
+.avatar-text {
+    -fx-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ===== STAT CARDS ===== */
+.stat-card {
+    -fx-background-color: -bg-white;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-hgrow: always;
+}
+
+.stat-title {
+    -fx-fill: -text-secondary;
+    -fx-font-size: 10;
+}
+
+.stat-value {
+    -fx-font-family: -font-family;
+    -fx-font-weight: bold;
+    -fx-font-size: 24;
+}
+
+.stat-subtitle {
+    -fx-font-size: 10;
+}
+
+/* ===== ASSET CARD ===== */
+.asset-card {
+    -fx-background-color: -bg-white;
+    -fx-background-radius: 15;
+    -fx-border-color: -border-color;
+    -fx-effect: -shadow-light;
+}
+
+.asset-visual {
+    -fx-pref-height: 120;
+}
+
+.asset-name {
+    -fx-font-family: -font-family;
+    -fx-font-weight: bold;
+    -fx-font-size: 18;
+}
+
+.asset-desc {
+    -fx-fill: gray;
+}
+
+/* ===== MISCELLANEOUS ===== */
+.separator {
+    -fx-background-color: -border-color;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-fit-to-width: true;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-bar {
+    -fx-accent: -success-color;
+}
+
+.progress-bar.high {
+    -fx-accent: -danger-color;
+}
+
+.progress-bar.medium {
+    -fx-accent: -warning-color;
+}
+
+/* ===== LABELS ===== */
+.label {
+    -fx-text-fill: -text-primary;
+}
+
+.label-small {
+    -fx-font-size: 10;
+    -fx-text-fill: -text-secondary;
+}
+
+.admin-label {
+    -fx-text-fill: -text-light;
+    -fx-font-weight: bold;
+    -fx-font-size: 10;
+}
